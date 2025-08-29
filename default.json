@@ -1,0 +1,86 @@
+{
+  "WBUI2":
+  {
+    "settings":
+    {
+      "openbutton": 0,
+      "hideicon": true,
+      "hideiconafter": 60,
+      "iconurl": "https://i.imgur.com/Jc2a0ut.png",
+      "disableicontext": true,
+      "iconposition": 3,
+      "icontextcolor": 0,
+      "openonstart": true,
+      "openonstartonlynewplayers": true,
+      "updateinterval": 12
+    },
+    "tabs": [
+      {
+        "layout": 1,
+        "buttontext": "<RichColor Color=\"1,0.65,0,1\">WELCOME</>",
+        "imageurl": "https://i.imgur.com/66pc6zN.jpeg",
+        "content": [
+          {
+            "title": "<TextStyle.Red>Welcome to OPServer!</>",
+            "text": "<RichColor Color=\"0,0,1,1\">I DONT WANT TOXIC PEOPLE IN MY SERVER, IF YOU ARE ONE OF THEM YOU CAN LEAVE YOURSELF ONLY, OTHERWISE I WILL MAKE YOU GO OUT WITH A BAN</>\n\n<RichColor Color=\"0,1,0,1\">20 points every 20 minutes!</>\n\n<RichColor Color=\"0,1,0,1\">Max Player LvL: 172</>\n\n<RichColor Color=\"0,1,0,1\">Max Wild Dino LvL: 300</>\n\n<RichColor Color=\"0,1,0,1\">Max Players per Tribe: 4</>\n\n<RichColor Color=\"0,1,0,1\">Wild Dino Wipe every 4 hours</>\n\n<RichColor Color=\"0,1,0,1\">Server WIPE every 2 weeks</>\n\n"
+          }
+        ]
+      },
+      {
+        "layout": 1,
+        "buttontext": "<RichColor Color=\"1,0.65,0,1\">RULES</>",
+        "imageurl": "https://i.imgur.com/RZ6LfcM.jpeg",
+        "content": [
+          {
+            "title": "<TextStyle.Red>Rules:</>",
+            "text": "<RichColor Color=\"0,0,1,1\">Any BREACH of any of these rules will be penalized.</>\n\n<RichColor Color=\"0,1,0,1\">1 - NO Meshing, glitch/exploit, hack or cheat.</>\n\n<RichColor Color=\"0,1,0,1\">2 - It is NOT ALLOWED to block the entrance of your base with something that CANNNOT BE BROKEN.</>\n\n<RichColor Color=\"0,1,0,1\">3 - All bases have to be raideable.</>\n\n<RichColor Color=\"0,1,0,1\">4 - DO NOT StreamSnipe.</>\n\n<RichColor Color=\"0,1,0,1\">5 - DO NOT impersonate anyone.</>\n\n<RichColor Color=\"0,1,0,1\">7 - DO NOT build massive Foundations/Pillars on an enemy base or on the map. Note: you can build on your own base as long as you do not exceed the outer limits.</>\n\n<RichColor Color=\"0,1,0,1\">8 - NO racism.</>\n\n<RichColor Color=\"0,1,0,1\">9 - DO NOT build turrets or traps in character spawn areas.</>\n\n<RichColor Color=\"0,1,0,1\">10 - If you do a FOB, it must be removed once the raid finish.</>\n\n<RichColor Color=\"0,1,0,1\">11 - DO NOT attack the same tribe all the time, give it a minimum of 12 hours of rest.</>\n\n<RichColor Color=\"0,0,1,1\">Rules are subject to change.</>"
+          }
+        ]
+      },
+      {
+        "layout": 1,
+        "buttontext": "<RichColor Color=\"1,0.65,0,1\">SHOP&KITS</>",
+        "imageurl": "https://i.imgur.com/uiG5WCz.jpeg",
+        "content": [
+          {
+            "title": "<RichColor Color=\"1,0.65,0,1\">Shop&Kits:</>",
+            "text": "<RichColor Color=\"0,0,1,1\">Press F3 to open and see all the OPServer-Shop</>\n\n<RichColor Color=\"0,1,0,1\">Free kits:</>\n\n<RichColor Color=\"0,1,0,1\">- Starter Kit (Tools, Base and PF Ptera) / Free:3 / Price:20</>\n\n<RichColor Color=\"0,1,0,1\">- Advanced Tools Kit (Mining Drill and Chainsaw ) / Free:1 / Price:100</>\n\n<RichColor Color=\"0,1,0,1\">Donator Tiers:</>\n\n<RichColor Color=\"0,1,0,1\">Premium Tier / 30 points every 20 minutes / 4 Ammo kits</>\n\n<RichColor Color=\"0,1,0,1\">VIP Tier / 40 points every 20 minutes / 6 Ammo Kits / 800 points on game shop</>\n\n<RichColor Color=\"0,1,0,1\">Elite Tier / 50 points every 20 minutes / 8 Ammo Kits / 2000 points on game shop</>\n\n<RichColor Color=\"0,1,0,1\">Diamond Tier / 60 points every 20 minutes / 12 Ammo Kits / 5000 points on game shop</>\n\n<RichColor Color=\"0,1,0,1\">All of this tiers can be purchase on the Website.</>\n\n"
+          }
+        ]
+      },
+      {
+        "layout": 1,
+        "buttontext": "<RichColor Color=\"1,0.65,0,1\">LIMITS</>",
+        "imageurl": "https://i.imgur.com/pAwdCBQ.jpeg",
+        "content": [
+          {
+            "title": "<RichColor Color=\"1,0.65,0,1\">Limits:</>",
+            "text": "<RichColor Color=\"0,1,0,1\">/showlimits - In game chat to show the limits of structures</>\n\n<RichColor Color=\"0,1,0,1\">You join to the discord channel to see more detailed the limits of structures on all the tier subs!</>\n\n"
+          }
+        ]
+      },
+      {
+        "layout": 1,
+        "buttontext": "<RichColor Color=\"1,0.65,0,1\">DROPS</>",
+        "imageurl": "https://i.imgur.com/pVvDCz4.jpeg",
+        "content": [
+          {
+            "title": "<RichColor Color=\"1,0.65,0,1\">Drops:</>",
+            "text": "<RichColor Color=\"0,1,0,1\">White Drops:</>\n\n<RichColor Color=\"0,1,0,1\"> - Consumables</>\n\n<RichColor Color=\"0,1,0,1\">Green Drops:</>\n\n<RichColor Color=\"0,1,0,1\"> - Resources</>\n\n<RichColor Color=\"0,1,0,1\">Blue Drops:</>\n\n<RichColor Color=\"0,1,0,1\"> - Ammo</>\n\n<RichColor Color=\"0,1,0,1\">Purple Drops:</>\n\n<RichColor Color=\"0,1,0,1\"> - Armor</>\n\n<RichColor Color=\"0,1,0,1\">Red Drops:</>\n\n<RichColor Color=\"0,1,0,1\"> - Turret&Ammo</>\n\n<RichColor Color=\"0,1,0,1\">Bosses:</>\n\n<RichColor Color=\"0,1,0,1\"> - Element & Structures</>\n\n<RichColor Color=\"0,1,0,1\">Beaver</>\n\n<RichColor Color=\"0,1,0,1\"> - Rare Resources</>\n\n"
+          }
+        ]
+      }
+    ],
+    "links": [
+      {
+        "text": "<RichColor Color=\"1,0.65,0,1\">DISCORD</>",
+        "url": "https://discord.gg/pwQ4u7uGX3"
+      },
+      {
+        "text": "<RichColor Color=\"1,0.65,0,1\">WEB SITE</>",
+        "url": "https://opserverstore.tip4serv.com/"
+      }
+    ],
+    "version": 2
+  }
+}
